@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Café coado -->
+  <defs>
+    <radialGradient id="g" cx="50%" cy="58%" r="50%"><stop offset="0" stop-color="#d3a06b" stop-opacity=".35"/><stop offset="1" stop-color="#d3a06b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="c" x1="0" x2="1"><stop offset="0" stop-color="#fbf6ef"/><stop offset="1" stop-color="#d6c6b4"/></linearGradient>
+  </defs>
+  <circle cx="100" cy="112" r="92" fill="url(#g)"/>
+  <ellipse cx="100" cy="164" rx="72" ry="13" fill="#b9a690"/>
+  <ellipse cx="100" cy="160" rx="72" ry="13" fill="url(#c)"/>
+  <path d="M150 100c28 0 28 36-6 34" fill="none" stroke="#e6d9ca" stroke-width="10" stroke-linecap="round"/>
+  <path d="M46 88h108l-8 52c-2 13-14 20-28 20H82c-14 0-26-7-28-20z" fill="url(#c)"/>
+  <ellipse cx="100" cy="88" rx="54" ry="12" fill="#fbf6ef"/>
+  <ellipse cx="100" cy="89" rx="47" ry="9" fill="#4a2a18"/>
+  <ellipse cx="88" cy="87" rx="14" ry="3" fill="#6b3f24"/>
+  <g fill="none" stroke="#f3e9dc" stroke-width="4" stroke-linecap="round" opacity=".55">
+    <path d="M82 70c-8-10 8-14 0-26"/><path d="M100 66c-8-10 8-14 0-28"/><path d="M118 70c-8-10 8-14 0-26"/>
+  </g>
+</svg>

@@ -4,22 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <title>NG Coffee · O melhor café da região</title>
+    <meta name="description" content="NG Coffee: cafeteria artesanal com grãos selecionados, ambiente para trabalhar e o melhor café da região.">
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
-    <title>NG COFFEs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body>
     <header class="header">
         <section>
-            <a href="#" class="logo">
-                <img src="./img/logo.png" alt="logo">
+            <a href="#home" class="logo">
+                <img src="./img/logo.svg" alt="NG Coffee">
             </a>
 
             <nav class="navbar">
-                <a href="#home">Home</a>            
+                <a href="#home">Home</a>
                 <a href="#about">Sobre</a>
                 <a href="#menu">Menu</a>
                 <a href="#review">Avaliações</a>
@@ -27,10 +29,10 @@
             </nav>
 
             <div class="icons">
-                <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/search--v1.png"
-                    alt="search--v1" />
-                <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/shopping-cart--v1.png"
-                    alt="shopping-cart--v1" />
+                <img width="26" height="26" src="https://img.icons8.com/ios-filled/30/ffffff/search--v1.png"
+                    alt="Buscar" />
+                <img width="26" height="26" src="https://img.icons8.com/ios-glyphs/30/ffffff/shopping-cart--v1.png"
+                    alt="Carrinho" />
             </div>
         </section>
     </header>
@@ -39,77 +41,74 @@
     <div class="home-container">
         <section id="home">
             <div class="content">
+                <span class="eyebrow">Cafeteria artesanal · desde 2024</span>
                 <h3>CODE COM O MELHOR CAFÉ DA REGIÃO</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id labore corrupti natus adipisci harum!
-                    Perferendis aspernatur, molestiae hic autem voluptate quidem eveniet ab! Ipsum sunt animi sed,
-                    expedita libero itaque.</p>
-                <a href="#" class="btn">Pegue o seu Agora</a>
+                <p>Grãos selecionados, torra artesanal e um ambiente feito para quem trabalha, estuda e cria.
+                    Wi-Fi rápido, tomadas em todas as mesas e café passado na hora.</p>
+                <a href="#menu" class="btn">Pegue o seu agora</a>
             </div>
+            <img class="home-art" src="./img/about-img.svg" alt="" aria-hidden="true">
         </section>
     </div>
 
     <section class="about" id="about">
         <h2 class="title">Sobre <span>Nós</span></h2>
         <div class="row">
-            <div>
-                <img src="./img/about-img.jpg" alt="sobre-nos">
+            <div class="image">
+                <img src="./img/about-img.svg" alt="Xícara de café com grãos ao redor">
             </div>
-            <di class="content">
-                <h3>O Que Faz Nosso Café Especial</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita vitae animi culpa aliquid.
-                    Accusamus, excepturi enim! Maiores odio placeat labore? Laboriosam nisi eum neque quis? Officia
-                    temporibus eius inventore commodi.</p>
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minima corrupti illo eos quis saepe animi
-                    blanditiis quasi, hic, repudiandae at deserunt? Debitis placeat ducimus, deserunt sit amet totam
-                    veritatis! Ab?</p>
-                <a href="#" class="btn">Saiba mais</a>
-            </di>
+            <div class="content">
+                <h3>O que faz nosso café especial</h3>
+                <p>Trabalhamos com grãos 100% arábica de pequenos produtores do sul de Minas, torrados em lotes
+                    pequenos toda semana. Assim cada xícara chega com aroma intenso e notas de chocolate e caramelo.</p>
+                <p>Nossos baristas preparam cada bebida na hora, do espresso ao coado, e o espaço foi pensado para
+                    quem passa o dia programando: mesas amplas, silêncio e café sem fim.</p>
+                <a href="#menu" class="btn">Saiba mais</a>
+            </div>
         </div>
     </section>
 
     <section class="menu" id="menu">
-        <h2 class="titlle">Nosso<span>Menu</span></h2>
+        <h2 class="title">Nosso <span>Menu</span></h2>
 
         <div class="box-container">
             <div class="box">
-                <img src="./img/menu-1.png" alt="item-1">
+                <img src="./img/menu-1.svg" alt="Café coado">
                 <h3>Café coado</h3>
-                <div class="price">R$ 15,99 <span>R$ 20,99</span></div>
-                <a href="#" class="btn">Adicione ao Carrinho</a>
+                <div class="price">R$ 9,90 <span>R$ 12,90</span></div>
+                <a href="#" class="btn">Adicione ao carrinho</a>
             </div>
             <div class="box">
-                <img src="./img/menu-2.png" alt="item-2">
-                <h3>Café coado</h3>
-                <div class="price">R$ 15,99 <span>R$ 20,99</span></div>
-                <a href="#" class="btn">Adicione ao Carrinho</a>
+                <img src="./img/menu-2.svg" alt="Espresso">
+                <h3>Espresso</h3>
+                <div class="price">R$ 7,90 <span>R$ 9,90</span></div>
+                <a href="#" class="btn">Adicione ao carrinho</a>
             </div>
             <div class="box">
-                <img src="./img/menu-3.png" alt="item-3">
-                <h3>Café coado</h3>
-                <div class="price">R$ 15,99 <span>R$ 20,99</span></div>
-                <a href="#" class="btn">Adicione ao Carrinho</a>
+                <img src="./img/menu-3.svg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <div class="price">R$ 14,90 <span>R$ 17,90</span></div>
+                <a href="#" class="btn">Adicione ao carrinho</a>
             </div>
             <div class="box">
-                <img src="./img/menu-4.png" alt="item-4">
-                <h3>Café coado</h3>
-                <div class="price">R$ 15,99 <span>R$ 20,99</span></div>
-                <a href="#" class="btn">Adicione ao Carrinho</a>
+                <img src="./img/menu-4.svg" alt="Latte">
+                <h3>Latte</h3>
+                <div class="price">R$ 15,90 <span>R$ 18,90</span></div>
+                <a href="#" class="btn">Adicione ao carrinho</a>
             </div>
             <div class="box">
-                <img src="./img/menu-5.png" alt="item-5">
-                <h3>Café coado</h3>
-                <div class="price">R$ 15,99 <span>R$ 20,99</span></div>
-                <a href="#" class="btn">Adicione ao Carrinho</a>
+                <img src="./img/menu-5.svg" alt="Mocha">
+                <h3>Mocha</h3>
+                <div class="price">R$ 17,90 <span>R$ 20,90</span></div>
+                <a href="#" class="btn">Adicione ao carrinho</a>
             </div>
             <div class="box">
-                <img src="./img/menu-6.png" alt="item-6">
-                <h3>Café coado</h3>
-                <div class="price">R$ 15,99 <span>R$ 20,99</span></div>
-                <a href="#" class="btn">Adicione ao Carrinho</a>
+                <img src="./img/menu-6.svg" alt="Cold brew">
+                <h3>Cold brew</h3>
+                <div class="price">R$ 16,90 <span>R$ 19,90</span></div>
+                <a href="#" class="btn">Adicione ao carrinho</a>
             </div>
-
         </div>
-
     </section>
 
     <section class="review" id="review">
@@ -117,49 +116,46 @@
 
         <div class="box-container">
             <div class="box">
-                <img src="./img/quote-img.png" class="quote">
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, autem atque delectus blanditiis
-                    rerum ratione quos saepe placeat deleniti odio. Aut maxime molestias voluptatibus ex adipisci ad
-                    quibusdam ipsum in.</p>
-                <img src="./img/pic-1.png" alt="foto-cliente" class="user">
+                <img src="./img/quote-img.svg" class="quote" alt="">
+                <p>Virou meu escritório oficial. O Wi-Fi não cai, as tomadas estão em todo lugar e o cappuccino
+                    é o melhor que já tomei no bairro.</p>
+                <img src="./img/pic-1.svg" alt="Foto de João Silva" class="user">
                 <h3>João Silva</h3>
-                <div class="stars">
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/star-half-empty.png" alt="star-half-empty" />
+                <div class="stars" aria-label="4,5 de 5 estrelas">
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-glyphs/30/ffffff/star-half-empty.png" alt="" />
                 </div>
             </div>
 
             <div class="box">
-                <img src="./img/quote-img.png" class="quote">
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, autem atque delectus blanditiis
-                    rerum ratione quos saepe placeat deleniti odio. Aut maxime molestias voluptatibus ex adipisci ad
-                    quibusdam ipsum in.</p>
-                <img src="./img/pic-2.png" alt="foto-cliente" class="user">
+                <img src="./img/quote-img.svg" class="quote" alt="">
+                <p>Atendimento atencioso e um cold brew perfeito para as tardes quentes. Sempre saio com um
+                    pacote de grãos para fazer em casa.</p>
+                <img src="./img/pic-2.svg" alt="Foto de Maria Santos" class="user">
                 <h3>Maria Santos</h3>
-                <div class="stars">
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
+                <div class="stars" aria-label="5 de 5 estrelas">
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
                 </div>
             </div>
 
             <div class="box">
-                <img src="./img/quote-img.png" class="quote">
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, autem atque delectus blanditiis
-                    rerum ratione quos saepe placeat deleniti odio. Aut maxime molestias voluptatibus ex adipisci ad
-                    quibusdam ipsum in.</p>
-                <img src="./img/pic-3.png" alt="foto-cliente" class="user">
+                <img src="./img/quote-img.svg" class="quote" alt="">
+                <p>Ambiente tranquilo para estudar e um espresso encorpado de verdade. Só queria que abrisse
+                    mais cedo aos domingos.</p>
+                <img src="./img/pic-3.svg" alt="Foto de Pedro Costa" class="user">
                 <h3>Pedro Costa</h3>
-                <div class="stars">
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
-                    <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="star--v1" />
+                <div class="stars" aria-label="4 de 5 estrelas">
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
+                    <img width="22" height="22" src="https://img.icons8.com/ios-filled/30/ffffff/star--v1.png" alt="" />
                 </div>
             </div>
         </div>
@@ -171,24 +167,25 @@
         <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29247.045903081274!2d-46.738403265924866!3d-23.608609767266277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce57ced76885af%3A0xa0144d5c05eb5f8e!2sBrunella!5e0!3m2!1spt-BR!2sbr!4v1768481639234!5m2!1spt-BR!2sbr"
             width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"></iframe>
+            referrerpolicy="no-referrer-when-downgrade" title="Mapa com a localização do NG Coffee"></iframe>
     </section>
 
     <section class="footer">
         <div class="share">
-            <a href="https://www.instagram.com/r_.moreiraa/" target="_blank">
-                <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png"
-                    alt="instagram-new" />
+            <a href="https://www.instagram.com/r_.moreiraa/" target="_blank" rel="noopener" aria-label="Instagram">
+                <img width="26" height="26" src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png"
+                    alt="Instagram" />
             </a>
-            <a href="https://www.linkedin.com/in/ryan-moreira-0426ba38a/" target="_blank">
-                <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png"
-                    alt="linkedin" />
+            <a href="https://www.linkedin.com/in/ryan-moreira-0426ba38a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <img width="26" height="26" src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png"
+                    alt="LinkedIn" />
             </a>
-            <a href="https://wa.me/5511988656453" target="_blank">
-                <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/whatsapp.png"
-                    alt="whatsapp" />
+            <a href="https://wa.me/5511988656453" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <img width="26" height="26" src="https://img.icons8.com/ios-glyphs/30/ffffff/whatsapp.png"
+                    alt="WhatsApp" />
             </a>
         </div>
+        <p class="credit">NG Coffee · Projeto de <a href="https://ryanng0104.github.io/portfolio/" target="_blank" rel="noopener">Ryan Moreira</a></p>
     </section>
 </body>
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Cappuccino: vista de cima com arte de coração no leite -->
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d3a06b" stop-opacity=".35"/><stop offset="1" stop-color="#d3a06b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cof" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#b9774a"/><stop offset="1" stop-color="#7a4424"/></radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="url(#g)"/>
+  <circle cx="100" cy="104" r="76" fill="#b9a690"/>
+  <circle cx="100" cy="100" r="76" fill="#f3ebe0"/>
+  <path d="M168 92c22-4 26 22 4 24" fill="none" stroke="#e6d9ca" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="54" fill="#fbf6ef"/>
+  <circle cx="100" cy="100" r="47" fill="url(#cof)"/>
+  <path d="M100 136c-28-18-38-32-30-46 7-12 24-10 30 2 6-12 23-14 30-2 8 14-2 28-30 46z" fill="#f6ead9"/>
+  <path d="M100 130c-18-12-24-21-19-30 4-7 13-6 19 3 6-9 15-10 19-3 5 9-1 18-19 30z" fill="#e7cfb1" opacity=".55"/>
+</svg>

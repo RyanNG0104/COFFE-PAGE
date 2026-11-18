@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Xícara grande com arte no leite e grãos de café ao redor -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#3a2717"/><stop offset="1" stop-color="#1b130d"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d3a06b" stop-opacity=".45"/><stop offset="1" stop-color="#d3a06b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cof" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#b9774a"/><stop offset="1" stop-color="#6e3c1f"/></radialGradient>
+    <g id="bean">
+      <ellipse rx="16" ry="11" fill="#5a341d"/>
+      <path d="M-13 2C-4-6 4 6 13-2" fill="none" stroke="#2a170b" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg)"/>
+  <circle cx="200" cy="205" r="170" fill="url(#glow)"/>
+  <use href="#bean" transform="translate(70 80) rotate(30)"/>
+  <use href="#bean" transform="translate(320 70) rotate(-20)"/>
+  <use href="#bean" transform="translate(345 300) rotate(60)"/>
+  <use href="#bean" transform="translate(60 320) rotate(-40)"/>
+  <use href="#bean" transform="translate(110 360) rotate(10) scale(.8)"/>
+  <use href="#bean" transform="translate(300 360) rotate(-70) scale(.85)"/>
+  <use href="#bean" transform="translate(35 200) rotate(80) scale(.75)"/>
+  <circle cx="200" cy="212" r="132" fill="#000" opacity=".3"/>
+  <circle cx="200" cy="205" r="132" fill="#e6d9ca"/>
+  <circle cx="200" cy="205" r="124" fill="#f3ebe0"/>
+  <path d="M318 188c42-8 48 40 6 44" fill="none" stroke="#e6d9ca" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="200" cy="205" r="92" fill="#fbf6ef"/>
+  <circle cx="200" cy="205" r="82" fill="url(#cof)"/>
+  <path d="M200 262c-44-28-60-52-48-74 11-20 38-17 48 3 10-20 37-23 48-3 12 22-4 46-48 74z" fill="#f6ead9"/>
+  <path d="M200 250c-30-20-40-36-32-50 7-12 24-10 32 4 8-14 25-16 32-4 8 14-2 30-32 50z" fill="#e7cfb1" opacity=".5"/>
+  <g fill="none" stroke="#f3e9dc" stroke-width="6" stroke-linecap="round" opacity=".4">
+    <path d="M170 60c-12-16 12-22 0-40"/><path d="M200 54c-12-16 12-22 0-42"/><path d="M230 60c-12-16 12-22 0-40"/>
+  </g>
+</svg>
